@@ -1,3 +1,5 @@
+This page lists all the known issues with the latest version of the add-on.
+
 ### Drag and drop to bookmark sidebar (special folders only)
 
 For this situation to happen, the add-on must have been configured to change the default bookmark folder location for the built-in bookmarking system and the bookmark sidebar must be open.
