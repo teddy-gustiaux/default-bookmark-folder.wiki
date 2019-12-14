@@ -4,7 +4,7 @@ This page lists all the known issues with the latest version of the add-on.
 
 For this situation to happen, the add-on must have been configured to change the default bookmark folder location for the built-in bookmarking system and the bookmark sidebar must be open.
 
-A user can drap and drop a tab or a link to a folder of the sidebar to bookmark it there.
+A user can drag and drop a tab or a link to a folder of the sidebar to bookmark it there.
 If a user tries to perform such action and is targeting the "Bookmarks Menu" or the "Other Bookmarks" folder, the created bookmark will be moved to the default bookmark folder configured in the add-on settings.
 All other folders will behave as expected (the bookmark is created in place and not moved).
 
