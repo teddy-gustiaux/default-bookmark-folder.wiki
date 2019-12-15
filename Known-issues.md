@@ -18,3 +18,5 @@ This add-on monitors them to detect created bookmarks that must be moved to the 
 
 Unfortunately, unlike other situations, there is no way to programmatically differentiate a bookmark created by Firefox in one of these folders to one created by a drag and drop action from the user.
 If an update to the WebExtension APIs allow to know or determine the source of the bookmark creation, then it is an issue that could be resolved.
+
+Please follow [issue 136](https://github.com/teddy-gustiaux/default-bookmark-folder/issues/136) for update regarding this, if any.
