@@ -6,7 +6,7 @@ This page lists all the known issues of the add-on which have been resolved or s
 
 ### Drag and drop to bookmark sidebar (special folders only)
 
-- Status: superseded
+- Status: [superseded](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#drag-and-drop-to-create-bookmarks)
 - First affected add-on version: 1.0
 - Last affected add-on version: 2.13.0
 
