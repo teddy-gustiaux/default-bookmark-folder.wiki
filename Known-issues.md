@@ -2,21 +2,25 @@ This page lists all the known issues with the latest version of the add-on.
 
 ### Table of Contents
 
-* [Drag and drop to bookmark sidebar (special folders only)](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#drag-and-drop-to-bookmark-sidebar-special-folders-only)
+* [Drag and drop to create bookmarks](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#drag-and-drop-to-bookmark-sidebar-special-folders-only)
 
-### Drag and drop to bookmark sidebar (special folders only)
+### Drag and drop to create bookmarks
 
-For this situation to happen, the add-on must have been configured to change the default bookmark folder location for the built-in bookmarking system and the bookmark sidebar must be open.
+- Status: active
+- First affected add-on version: 3.0.0
+- Blocker: Firefox internal system / lack of APIs
 
-A user can drag and drop a tab or a link to a folder of the sidebar to bookmark it there.
-If a user tries to perform such action and is targeting the "Bookmarks Menu" or the "Other Bookmarks" folder, the created bookmark will be moved to the default bookmark folder configured in the add-on settings.
-All other folders will behave as expected (the bookmark is created in place and not moved).
+For this situation to happen, the add-on must have been configured to change the default bookmark folder location for the built-in bookmarking system and a bookmark must be created by drag and dropping a tab or a link to a bookmark location (either via the bookmark toolbar or the bookmark sidebar).
 
-This behavior is happening because the "Bookmarks Menu" and the "Other Bookmarks" folders are system folders.
-In other words, any bookmark created by Firefox will be placed in one of them.
-This add-on monitors them to detect created bookmarks that must be moved to the location configured in the add-on settings.
+Bookmarks that are moved are not affected.
+If you have selected a default bookmark folder location for the built-in bookmarking, in other words if it is set to "*No folder selected (use Firefox's default bookmark location)*", then you will not be affected.
 
-Unfortunately, unlike other situations, there is no way to programmatically differentiate a bookmark created by Firefox in one of these folders to one created by a drag and drop action from the user.
+A user can drag and drop a tab or a link to a folder to bookmark it there.
+If a user tries to perform such action, the created bookmark will be moved to the default bookmark folder configured in the add-on settings.
+
+This behavior is happening because Firefox no longer has a default internal bookmark folder, and does not indicate who created the bookmark (user or system), or how (drag and drop, via the star pane, etc.).
+In other words, any bookmark created will be treated the same by the add-on and moved to the default configured bookmark folder.
+
 If an update to the WebExtension APIs allow to know or determine the source of the bookmark creation, then it is an issue that could be resolved.
 
-Please follow [issue 136](https://github.com/teddy-gustiaux/default-bookmark-folder/issues/136) for update regarding this, if any.
+Please follow [issue 399](https://github.com/teddy-gustiaux/default-bookmark-folder/issues/399) for update regarding this, if any.
