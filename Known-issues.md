@@ -1,5 +1,7 @@
 This page lists all the known issues with the latest version of the add-on.
 
+_Note: this page will soon be updated to reflect changes once the `4.0.0` version is published._
+
 ### Table of Contents
 
 * [Drag and drop to create bookmarks](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#drag-and-drop-to-bookmark-sidebar-special-folders-only)
@@ -7,7 +9,7 @@ This page lists all the known issues with the latest version of the add-on.
 ### Drag and drop to create bookmarks
 
 - Status: active
-- First affected add-on version: 3.0.0
+- First affected add-on version: `3.0.0`
 - Blocker: Firefox's internal system / lack of APIs
 
 For this situation to happen, the add-on must have been configured to change the default bookmark folder location for the built-in bookmarking system and a bookmark must be created by drag and dropping a tab or a link to a bookmark location (either via the bookmark toolbar or the bookmark sidebar).
