@@ -3,12 +3,13 @@ This page lists all the known issues of the add-on which have been resolved or s
 ### Table of Contents
 
 * [Superseded - Drag and drop to bookmark sidebar (special folders only)](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#drag-and-drop-to-bookmark-sidebar-special-folders-only)
+* [Superseded - Importing bookmarks](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#importing-bookmarks)
 
 ### Drag and drop to bookmark sidebar (special folders only)
 
-- Status: [superseded](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#drag-and-drop-to-create-bookmarks)
-- First affected add-on version: 1.0
-- Last affected add-on version: 2.13.0
+- Status: [superseded](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#drag-and-drop-to-create-bookmarks) ⬆️ 
+- First affected add-on version: `1.0.0`
+- Last affected add-on version: `2.13.0`
 
 For this situation to happen, the add-on must have been configured to change the default bookmark folder location for the built-in bookmarking system and the bookmark sidebar must be open.
 
@@ -24,3 +25,13 @@ Unfortunately, unlike other situations, there is no way to programmatically diff
 If an update to the WebExtension APIs allow to know or determine the source of the bookmark creation, then it is an issue that could be resolved.
 
 Please follow [issue 136](https://github.com/teddy-gustiaux/default-bookmark-folder/issues/136) for update regarding this, if any.
+
+### Importing bookmarks
+
+- Status: resolved ✅ 
+- First affected add-on version: `3.0.0`
+- Resolved in add-on version: `4.0.0`
+
+For this situation to happen, the add-on must have been configured to change the default bookmark folder location for the built-in bookmarking system.
+
+Importing bookmarks (either HTML or JSON format) would be using the default bookmark folder location set for the built-in bookmarking system rather than the folder defined in the bookmark backup file.
