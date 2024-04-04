@@ -3,7 +3,7 @@ This page lists all the known issues of the add-on which have been resolved or s
 ### Table of Contents
 
 * [Superseded - Drag and drop to bookmark sidebar (special folders only)](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#drag-and-drop-to-bookmark-sidebar-special-folders-only)
-* [Superseded - Importing bookmarks](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues#importing-bookmarks)
+* [Superseded - Importing bookmarks](https://github.com/teddy-gustiaux/default-bookmark-folder/wiki/Known-issues-resolved-or-superseded#importing-bookmarks)
 
 ### Drag and drop to bookmark sidebar (special folders only)
 
